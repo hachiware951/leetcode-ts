@@ -17,5 +17,10 @@
   "bugs": {
     "url": "https://github.com/hachiware951/leetcode-ts/issues"
   },
-  "homepage": "https://github.com/hachiware951/leetcode-ts#readme"
+  "homepage": "https://github.com/hachiware951/leetcode-ts#readme",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
 }
