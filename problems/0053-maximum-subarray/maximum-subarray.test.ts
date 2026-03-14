@@ -5,11 +5,13 @@ import { maxSubArray as bruteForceRecomputeSum } from "./solutions/brute-force-r
 import { maxSubArray as bruteForceRunningSum } from "./solutions/brute-force-running-sum";
 import { maxSubArray as kadane } from "./solutions/kadane";
 
+type MaxSubArraySolution = (nums: number[]) => number;
+
 const solutions = [
   ["brute-force-recompute-sum.ts", bruteForceRecomputeSum],
   ["brute-force-running-sum.ts", bruteForceRunningSum],
   ["kadane.ts", kadane],
-] as const;
+] as const satisfies ReadonlyArray<readonly [string, MaxSubArraySolution]>;
 
 describe("0053. Maximum Subarray", () => {
   for (const [name, solve] of solutions) {
